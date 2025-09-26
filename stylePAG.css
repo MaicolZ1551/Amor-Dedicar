@@ -1,0 +1,162 @@
+body {
+    background-color: #FFC2D1;
+    padding: 1rem;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Particles */
+.particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.particle {
+    position: absolute;
+    animation: float linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* style of page */
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 40px;
+    color: #FB6F92;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+
+p {
+    font-size: 25px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1800px; 
+    margin: auto; 
+    z-index: 10;
+    position: relative;
+}
+
+.letter, .kuromi {
+    flex: 1;
+    border-radius: 1rem;
+    padding: 2rem;
+    font-size: 18px;
+    line-height: 1.5;
+    display: block;
+    width: 40vh;
+}
+
+.letter {
+    border-radius: 1rem;
+    padding: 1.2%;
+    border: 8px solid #FB6F92;
+    background-color: #ff809f;
+}
+
+.kuromi {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 710px;
+}
+
+.kuromi img {
+    width: 700px;
+    height: 700px;
+    padding: 20px;
+    object-fit: contain;
+}
+
+.fecha {
+    width: 100%;
+    height: 55px;
+    background-color: #FF8FAB;
+    text-align: center;
+    border-radius: 1rem;
+    z-index: 10;
+    position: relative;
+}
+
+.time {
+    width: 100%;
+    height: 80px;
+    text-align: center;
+    z-index: 10;
+    position: relative;
+}
+
+.container2 {
+    display: flex;
+    flex-wrap: wrap;
+    z-index: 10;
+    position: relative;
+}
+
+.cart {
+    padding: 0.2rem;
+    flex-grow: 1;
+    flex-basis: 200;
+    width: 300px;
+    height: 350px;
+    background-color: #FB6F92;
+    margin: 15px;
+    border-radius: 1rem;
+}
+
+.video  {
+    text-align: center;
+}
+
+/* --- RESPONSIVE: para celulares y pantallas pequeñas --- */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .letter, .kuromi {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .kuromi {
+        height: auto;
+    }
+
+    .kuromi img {
+        width: 100%;
+        height: auto;
+        max-width: 400px;
+    }
+}
